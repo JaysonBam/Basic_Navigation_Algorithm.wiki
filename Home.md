@@ -14,3 +14,6 @@ Another prevalent method for storing edge data is through the use of an adjacenc
 
 ### 3. [Adjacency list](https://en.wikipedia.org/wiki/Adjacency_list)
 The adjacency list method represents a balanced compromise between the two aforementioned techniques. An illustrative example of this data structure can be found by following the provided [link](https://en.wikipedia.org/wiki/Adjacency_list). Although it may not excel in terms of time-cost operations or memory efficiency, the adjacency list offers a satisfactory trade-off, particularly when dealing with moderately populated or non-densely populated edges.
+
+## [Dijkstra's Algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)
+/Information to come/
